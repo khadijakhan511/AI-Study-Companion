@@ -1,0 +1,20 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Java build files
+out/
+target/
+*.class
+sources.txt
+
+# Personal data
+data/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Original nested project backup
+AI_Study_Companion_Final/
